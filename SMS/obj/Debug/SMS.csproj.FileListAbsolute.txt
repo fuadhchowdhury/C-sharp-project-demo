@@ -1,0 +1,12 @@
+C:\Users\HP\source\repos\SMSsol\SMS\bin\Debug\SMS.exe.config
+C:\Users\HP\source\repos\SMSsol\SMS\bin\Debug\SMS.exe
+C:\Users\HP\source\repos\SMSsol\SMS\bin\Debug\SMS.pdb
+C:\Users\HP\source\repos\SMSsol\SMS\obj\Debug\SMS.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\SMSsol\SMS\obj\Debug\SMS.Form1.resources
+C:\Users\HP\source\repos\SMSsol\SMS\obj\Debug\SMS.Properties.Resources.resources
+C:\Users\HP\source\repos\SMSsol\SMS\obj\Debug\SMS.csproj.GenerateResource.cache
+C:\Users\HP\source\repos\SMSsol\SMS\obj\Debug\SMS.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\SMSsol\SMS\obj\Debug\SMS.exe
+C:\Users\HP\source\repos\SMSsol\SMS\obj\Debug\SMS.pdb
+C:\Users\HP\source\repos\SMSsol\SMS\obj\Debug\SMS.Home.resources
+C:\Users\HP\source\repos\SMSsol\SMS\obj\Debug\SMS.frmStudentRegistration.resources
